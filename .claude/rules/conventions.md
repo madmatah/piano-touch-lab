@@ -60,5 +60,5 @@ The names and the structure say what the code does, and the tests state the busi
 
 - **Outside input is checked before use.** A backup file the user loads, what the browser's `localStorage` returns, the address and its parameters, and the numbers typed into a field are checked for their shape and their bounds. Malformed input fails cleanly, with a message the user can read, without crashing the page or corrupting the stores.
 - **The backup file is checked against the schemas of `src/lib/backup/measure-backup.ts`** before anything is written to a store.
-- **The page requests nothing from another site** but the analytics script of the demo, which only the demo build adds (`APP_ENV=demo`): the fonts are self-hosted, since a request to a CDN would hand the visitor's address to a third party.
+- **The page requests nothing from another site:** the fonts are self-hosted, since a request to a CDN would hand the visitor's address to a third party.
 - **Outside text never reaches a parser of markup, script, styles or addresses.** React escapes the text it renders: never `dangerouslySetInnerHTML`, `innerHTML` or `insertAdjacentHTML`, and never an `href`, a `src` or an inline style built from outside text. i18next leaves its interpolations unescaped for React to escape, so a translated string reaches the page only through `t()` or `<Trans>`.

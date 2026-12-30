@@ -19,7 +19,7 @@ Read first: `.claude/rules/repository.md`, `.claude/rules/conventions.md` > Inpu
 - **Outside input** (`.claude/rules/conventions.md` > Input from outside the program): a backup file the user loads, what `localStorage` returns, the address and its parameters, the numbers typed into a field. Parsing checks shape and bounds before use, and malformed input fails cleanly, without a blank page or a corrupted store.
 - **Injection** (`.claude/rules/conventions.md` > Input from outside the program):
   - markup, styles or addresses built from outside text, or a translated string that reaches the page other than through `t()` or `<Trans>`;
-  - a script added to the page by the build, other than the demo's analytics, or text from a pull request, a file or the network that reaches a shell command.
+  - a script, a font or any other resource that the page would request from another site, or text from a pull request, a file or the network that reaches a shell command.
 - **Secrets** (`.claude/rules/repository.md` > What belongs in the repository): tokens, keys or personal paths in code, configuration, logs, documents or test fixtures.
 - **Dependencies** (`.claude/rules/configuration.md` > Dependencies):
   - an unknown or unmaintained publisher, or a license that is not permissive;

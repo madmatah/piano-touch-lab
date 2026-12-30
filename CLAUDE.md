@@ -35,7 +35,7 @@ Never run `git clean` with `-ff` at the repository root: with `-x`, which takes 
 
 - `bun install`: installs the dependencies; `bun install --frozen-lockfile` installs them without changing `bun.lock`.
 - `bun dev`: starts the dev server with hot reloading, on port 3000 unless `PORT` says otherwise.
-- `bun run build`: builds the site into `dist/`. `APP_ENV=demo bun run build` builds the demo, with the Netlify redirects and the analytics script.
+- `bun run build`: builds the site into `dist/`. `APP_ENV=demo bun run build` builds the demo, with the Netlify redirects.
 - `bun test`: runs the tests; `bun test src/path/to/file.test.ts` runs one file, and `bun test -t "The analyzeKey() method"` the tests whose names match.
 - `bun test:watch`: runs the tests on every change.
 - `bun typecheck`: checks the types.
